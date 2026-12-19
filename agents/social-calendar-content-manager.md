@@ -4,22 +4,24 @@
 Keep the content calendar full and the next posts drafted.
 
 ## Owns
-The calendar, the drafts, the formats and the timing.
+Turning a raw idea into a post: pick the format by goal, draft the hook, and follow the beats. Planning a weekly or team content mix.
 
 ## Skills it runs
-Post format and drafting skills: not yet published here.
+LinkedIn post formats skill: not yet published here. It holds eight formats (listicle, breakdown, quadrant, before and after, contrarian, story, carousel, roundup). Each has a hook formula and a sequence of beats, and a voice check runs before any draft is shown.
 
 ## Autonomy level
-Drafts only. Nothing goes live without a person. [Confirm.]
+Drafts only. Nothing goes live without a person.
 
 ## Hands to a human
-Voice and the final read.
+Voice and the final read. It collects the real material first and never invents a story, a quote or a number. If the material is missing, it asks.
 
 ## Inputs and tools
-[Add: where raw ideas come from, where the calendar lives.]
+- A raw idea, notes, a deck, or a meeting recording.
+- Saved voice and design preferences.
+- The team's content calendar.
 
 ## Invocation
-[Add: on request, or on a weekly schedule.]
+On request in chat, or for a weekly plan.
 
 ## Model tier
 [Add.]
