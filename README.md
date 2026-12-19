@@ -16,7 +16,6 @@ This is a living practice guide. It reflects how we run these roles today, and t
 | 4 | [Social Calendar and Content Manager](agents/social-calendar-content-manager.md) | The content calendar and post drafts | Running internally |
 | 5 | [Events Planner](agents/events-planner.md) | Event plans, audience and outreach | Running internally |
 | 6 | [Meeting Prep and Follow-up Chief of Staff](agents/meeting-prep-chief-of-staff.md) | Prep before customer meetings, next steps after | Playbook available |
-| 7 | [Executive Assistant](agents/executive-assistant.md) | Expenses and calendar | Running internally |
 
 "Running internally" means the role works today and its skill files are not published here yet. They will be added as they are cleaned up.
 
